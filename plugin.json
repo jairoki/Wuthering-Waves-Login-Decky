@@ -1,0 +1,7 @@
+{
+  "name": "Wuthering Waves Login Decky",
+  "author": "Wuthering Waves Login Decky contributors",
+  "api_version": 1,
+  "flags": [],
+  "publish": {"tags":["utility"],"description":"Center hidden Wuthering Waves login dialogs on Steam Deck."}
+}
